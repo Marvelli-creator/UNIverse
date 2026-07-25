@@ -1,0 +1,5 @@
+# Obsidian vault settings (local to each machine, no need to share)
+.obsidian/
+
+# macOS
+.DS_Store
